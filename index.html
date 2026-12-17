@@ -53,8 +53,142 @@
     <!--┃                                                   ┃-->
     <body>
         <!--┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓-->
-        <!--┃                                                   ┃-->
-        <!--┃                                                   ┃-->
+        <!--┃ [Y0]												┃-->
+        <header class="Y0">
+            <!--┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓-->
+            <!--┃ [X0Y0]											┃-->
+            <div class="Search" id="X0Y0">
+                <!--┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓-->
+                <!--┃ [X0Y0-X0]									    	┃-->
+                <button
+                    class        ="SearchIconButton"
+                    id           ="X0Y0-X0"
+                    aria-label   ="Toggle search"
+                    aria-expanded="false"
+                    aria-controls="SearchPanel"
+                >
+                    <svg
+                        viewBox       ="0 0 24 24"
+                        width         ="18"
+                        height        ="18"
+                        fill          ="none"
+                        stroke        ="currentColor"
+                        stroke-width  ="2"
+                        stroke-linecap="round"
+                    >
+                        <circle cx="11" cy="11" r="7"/>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    </svg>
+                </button>
+                <!--┃ [X0Y0-X0] 		        						┃-->
+                <!--┣━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━┫-->
+                <!--┃ [X0Y0-X1]											┃-->
+                <div class="Search-panel" id="X0Y0-X1">
+                    <!--┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓-->
+                    <!--┃ [X0Y0-Z0X1]										┃-->
+                    <div class="Search-input-wrap">
+                        <svg
+                            viewBox       ="0 0 24 24"
+                            fill          ="none"
+                            stroke        ="currentColor"
+                            stroke-width  ="2"
+                            stroke-linecap="round"
+                        >
+                            <circle cx="11" cy="11" r="7" />
+                            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                        </svg>
+                        <input
+                            type="text"
+                            id="SearchInput"
+                            class="Search-input"
+                            placeholder=". . ."
+                            autocomplete="off"
+                            aria-label="Search"
+                        >
+                        <button
+                            type="button"
+                            class="Search-clear"
+                            id="SearchClear"
+                            aria-label="Clear search"
+                        >
+                            ✕
+                        </button>
+                    </div>
+                    <!--┃ [X0Y0-Z0X1]										┃-->
+                    <!--┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛-->
+                    <!--┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓-->
+                    <!--┃ [X0Y0-Z1X1]										┃-->
+                    <div
+                        class="Search-results"
+                        id="SearchResults"
+                        role="listbox"
+                        aria-label="Search results">
+                    </div>
+                    <div
+                        id="SearchStatus"
+                        class="SearchOnly"
+                        aria-live="polite">
+                    </div>
+                    <!--┃ [X0Y0-Z1X1]										┃-->
+                    <!--┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛-->
+
+                    <!--┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓-->
+                    <!--#region	   [X0Y0-Z0X1] 						    	┃-->
+                    <!--#endregion [X0Y0-Z0X1] 						    	┃-->
+                    <!--┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛-->
+                    <!--┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓-->
+                    <!--#region	   [X0Y0-Z1X1] 								┃-->
+                    <!--#endregion [X0Y0-Z1X1] 								┃-->
+                    <!--┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛-->
+                </div>
+                <!--┃ [X0Y0-X1]											┃-->
+                <!--┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛-->
+            </div>
+            <!--┃ [X0Y0]											┃-->
+            <!--┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛-->
+        </header>
+        <!--┃ [Y0]												┃-->
+        <!--┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛-->
+        <!--┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓-->
+        <!--┃ [Y1]												┃-->
+        <div id="Y1"
+        >
+            <!--┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓-->
+            <!--┃ [X0Y1] <img src="index/X0Y1.png"                  ┃-->
+            <img src="index/X0Y1.png" alt="index/X0Y1" id="X0Y1">
+            <!--┃ [X0Y1] <img src="index/X0Y1.png"                  ┃-->
+            <!--┣━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━┫-->
+            <!--#region	   [X1Y1] 'MATRIX','Rℕ tensor library of the machine meta-language.'-->
+            <div>
+                <!--┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓-->
+                <!--#region	   [X1Y1-Y0] 'MATRIX' 		    			┃-->
+                <h1>MATRIX</h1>
+                <!--#endregion [X1Y1-Y0] 'MATRIX' 		    			┃-->
+                <!--┣━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━━ ━┫-->
+                <!--#region	   [X1Y1-Y1] 'Rℕ tensor library of the machine meta-language.'-->
+                <p>Rℕ tensor library of the machine meta-language.</p>
+                <!--#endregion [X1Y1-Y1] 'Rℕ tensor library of the machine meta-language.'-->
+                <!--┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛-->
+            </div>
+            <!--#endregion [X1Y1] 'MATRIX','Rℕ tensor library of the machine meta-language.'-->
+            <!--┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛-->
+        </div>
+        <!--┃ [Y1]												┃-->
+        <!--┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛-->
+        <!--┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓-->
+        <!--┃ [Y3]												┃-->
+        <main>
+            <!--┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓-->
+            <!--┃ [.gitignore]										┃-->
+            <section>
+                <hr>
+                <details><summary>.gitignore</summary>
+                <p>...</p>
+            </section>
+            <!--┃ [.gitignore]										┃-->
+            <!--┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛-->
+        </main>
+        <!--┃ [Y3]												┃-->
         <!--┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛-->
     </body>
     <!--┃                                                   ┃-->
