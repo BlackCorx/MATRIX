@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "XPY"
+version = "0.0.0"
+description = "Meta-Python."
+readme = "_.md"
+requires-python = ">=3.12"
+
+authors = [
+    {name = "BlackCoreΔ"}
+]
+
+[tool.setuptools]
+packages = ["XPY"]
+
+[tool.setuptools.package-dir]
+XPY = "."
