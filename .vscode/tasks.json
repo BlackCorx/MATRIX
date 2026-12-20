@@ -1,0 +1,17 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "CMD: /C Start https://github.com/BlackCorx/MATRIX",
+            "type": "process",
+            "command": "cmd",
+            "problemMatcher": [],
+            "args": [
+                "/c",
+                "start",
+                "",
+                "https://github.com/BlackCorx/MATRIX"
+            ],
+        }
+    ]
+}

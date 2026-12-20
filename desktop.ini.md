@@ -18,7 +18,7 @@ The `desktop.ini` file is a hidden configuration file that [Windows](https://www
 ## >
 ```ini
 [.ShellClassInfo]
-IconResource=A:\X\MATRIX\D\desktop_ini\IconResource.ico,0
+IconResource=A:\X\MATRIX\D\desktop_ini\IconResource\X.ico,0
 ```
 >`[.ShellCalssInfo]`: Appearance and basic behavior of the folder
 >>`IconResource`: Icon of the folder: `path,index`. Accepts `.ico`, `.dll` or `.exe`; `index` selects the icon inside the file (`0` = first). Supports environment variables (`%SystemRoot%\system32\shell32.dll,4`)

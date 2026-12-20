@@ -1,0 +1,15 @@
+{
+	"explorer.sortOrderLexicographicOptions": "unicode",
+	"explorer.sortOrder"            : "mixed",
+	"python-envs.defaultEnvManager" : "ms-python.python:system",// The default environment manager for creating and managing environments.
+	"python-envs.pythonProjects"    : [// The list of Python projects.
+		{
+			"path"           : "..",
+			"envManager"     : "ms-python.python:venv",
+			"packageManager" : "ms-python.python:pip"
+		}
+	],
+	"python.analysis.extraPaths": [
+		"A:\\X\\MATRIX\\X\\X"
+	]
+}
