@@ -1,5 +1,7 @@
 # MATRIX
 
+Rℕ tensor library of the machine meta-language.
+
 ## /
 - [index.html](index.html.md)
 ---
@@ -10,4 +12,5 @@
 - [/XJS](XJS/_.md)
 - [/XPY](XPY/_.md)
 ---
-- [.vscode](/.vscode/_.md)
+- [.git](.git.md)
+- [.gitignore](.gitignore.md)
